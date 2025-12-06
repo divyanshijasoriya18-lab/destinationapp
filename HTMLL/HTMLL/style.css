@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap");
+body {
+  font-family: "Momo Trust Display", sans-serif;
+  background-color: black;
+  color: white;
+}
+/* table,
+tr,
+td,
+th {
+  border: 2px solid black;
+} */
+
+.my-table-one {
+  border: 2px solid white;
+  padding: 15px;
+}
+.mycolums {
+  border: 2px solid white;
+  padding: 15px;
+}
+.table-rows > th {
+  border: 2px solid white;
+  padding: 15px;
+  background-color: brown;
+  color: white;
+}
+.table-container {
+  display: flex;
+  justify-content: center;
+}

@@ -1,0 +1,51 @@
+@import url("https://fonts.googleapis.com/css2?family=Playwrite+MX+Guides&display=swap");
+
+body {
+  font-family: "Playwrite MX Guides", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1.heading {
+  font-size: 30px;
+  color: aqua;
+  background-color: antiquewhite;
+  border-radius: 30px;
+  padding: 20px;
+  margin: 30px;
+  text-align: center;
+}
+
+form.myform {
+
+  width: 600px;
+  margin: 0px auto;
+  padding: 20px;
+}
+
+input.myinputs {
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 13px;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  background: #c8dcbf;
+  color: #7c1a1a;
+}
+
+select.myselect {
+  margin-bottom: 15px;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.submit {
+  cursor: pointer;
+}
+
+.mygreeting {
+  font-size: 60px;
+}

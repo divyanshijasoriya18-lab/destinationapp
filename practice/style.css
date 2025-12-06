@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+body{
+    font-family: "Playfair Display", serif;
+    background-color: cadetblue;
+    color: azure;
+}
+h1.myheading{
+    background-color: black;
+    color: red;
+    text-align: center;
+    font-size: 70px;
+    font-weight: bolder;
+    border-radius: 30px;
+    margin: 10px;
+    padding: 15px;
+}
+form.myform {
+display: flex;
+flex-direction: column;
+width: 700px;
+margin: 0% auto;
+padding: 30px;
+}
+input.myinputs {
+    padding: 15px;
+    border-radius: 15px;
+    margin: 10px;
+}
+select.myselect {
+    border-radius: 15px;
+    padding: 15px;
+    margin: 10px;
+}
+.my-container{
+    background-color: floralwhite;
+    color: black;
+}
+label.mytitles{
+    font-weight: bolder;
+    text-align: center;
+}
+.sumbit{
+    cursor: pointer;
+}
+.myresult{
+    font-size: 80px;
+    text-align: center;
+    color: deeppink;
+    background-color: aquamarine;
+}

@@ -1,0 +1,22 @@
+body {
+  background-color: black;
+  color: white;
+}
+/* 1.class ko call dot laga ke
+2. id ko call # laga ke
+3. inbuilt tags ko directly likhna hota hai */
+.myheading {
+  color: green;
+  font-size: 30px;
+  font-weight: bold;
+}
+a.myanchor {
+  color: chartreuse;
+  font-size: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  padding-right: 20px;
+}
+iframe.hero {
+  margin: 15px;
+}

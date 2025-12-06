@@ -1,0 +1,44 @@
+@import url("https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap");
+
+body {
+  font-family: "Momo Trust Display", sans-serif;
+}
+h1.heading {
+  color: brown;
+  font-size: 50px;
+  text-align: center;
+  background: #000000;
+  border-radius: 30px;
+  padding: 20px;
+  margin: 10px;
+  /* padding-top: 176px; */
+  /* margin-top: 176px; */
+}
+form.myform {
+  display: flex;
+  flex-direction: column;
+  width: 600px;
+  margin: 0px auto;
+  padding: 20px;
+  /* margin: 20px; */
+}
+input.myinputs {
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 13px;
+}
+.form-container {
+  background: #d0e6cf;
+  color: #b20808;
+}
+select.myselect {
+  margin-bottom: 15px;
+  padding: 15px;
+  border-radius: 12px;
+}
+.submit {
+  cursor: pointer;
+}
+.mygreeting {
+  font-size: 60px;
+}

@@ -1,0 +1,11 @@
+.form-container {
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  margin: 0 px auto;
+}
+.myform {
+  text-align: center;
+  color: tomato;
+  background-color: beige;
+}

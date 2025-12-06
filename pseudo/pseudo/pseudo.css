@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e0eafc, #cfdef3);
+  padding: 20px;
+}
+
+/*phli baat toh kisi bhi normal class ko pesudo class banaya jaa skta hai */
+/* usko banane ke liye we use (::) , now after mtlb actual container ke baad, before mtlb phle */
+.heading::before {
+  content: " My name is CSS";
+  color: red;
+  font-size: 20px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  padding-right: 10px;
+}
+.heading::after {
+  content: " My name is CSS";
+  color: red;
+  font-size: 20px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  padding-right: 10px;
+}
+.mybox,
+.mybox2 {
+  width: 200px;
+  height: 200px;
+  background-color: aqua;
+  border: 5px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.mybox::after {
+  content: "This is pseudo box";
+  width: 200px;
+  height: 200px;
+  background-color: rgb(252, 233, 23);
+  border: 5px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  right: -18vw;
+  top: -1vh;
+}
+.mybox2::after {
+  content: "";
+  background-image: url(./myhero.jpg);
+  background-size: cover;
+  width: 200px;
+  height: 200px;
+  background-color: rgb(252, 233, 23);
+  border: 5px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  right: -18vw;
+  top: -1vh;
+}
+
+button.btn {
+  padding: 10px;
+  margin: 10px;
+  background: black;
+  color: white;
+  border-radius: 20px;
+}
+.btn:hover {
+  color: brown;
+  background-color: white;
+  transform: scale(1.5);
+  transition: 1s;
+}

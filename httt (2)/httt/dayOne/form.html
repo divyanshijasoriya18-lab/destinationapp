@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forms</title>
+    <link rel="stylesheet" href="stylee.css" />
+  </head>
+  <body>
+    <h1 class="myform">Forms in HTML</h1>
+    <!-- Forms are used to collect the information from the user and send it anywhere over the internet. You can send it in database, you can store it locally on your web browser
+    >> you can take the input from the user in many ways .For ex- name, email. password, phone, country etc. 
+    
+    -->
+    <!-- form banta hai form tag se -->
+    <!-- input is the tag jisse aap tarah -tarah ki info user se collect kr paoege -->
+    <!-- label is the tag jo ki yeh btata hai ki input kis type ka hai -->
+    <!-- actin is the attribute which redirects the user when the form is submitted , it is very similar to the href in anchor tag-->
+    <!-- input is an self-closing tag.  -->
+   
+      <form action="https://www.flipkart.com/">
+         <div class="form-container">
+  <label for="name">Name</label>
+        <input id="name" placeholder="Enter your name" required type="text" />
+        <label for="email">Email</label>
+        <input id="email" placeholder="Enter your email" type="email" />
+        <label for="password">Password</label>
+        <input
+          id="password"
+          placeholder="Enter your Password"
+          type="password"
+        />
+        <label for="country">Country</label>
+        <select name="" id="">
+          <!-- dROPDOWN - jisme se ek select krna hota hai -->
+          <option value="India">India</option>
+          <option value="India">Australia</option>
+          <option value="India">Zimabwe</option>
+          <option value="India">USA</option>
+          <option value="India">India</option>
+        </select>
+
+        <label for="phone">Phone</label>
+        <input id="phone" placeholder="Enter your Phone" type="tel" />
+        <label for="search">Search</label>
+        <input id="search" placeholder="Enter your search" type="search" />
+        <label for="date">Date</label>
+        <input type="date" id="date" />
+        <input type="submit" value="Submit the Form" />
+
+         </div>
+            </form>
+    </div>
+  </body>
+</html>

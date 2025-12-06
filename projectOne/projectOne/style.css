@@ -1,0 +1,62 @@
+@import url("https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap");
+
+body {
+  font-family: "Momo Trust Display", sans-serif;
+  background-color: black;
+  color: white;
+}
+
+ul.my-nav-list {
+  display: flex;
+  gap: 20px;
+}
+
+ul > li {
+  list-style: none;
+}
+a.my-nav-links {
+  color: white;
+  text-decoration: none;
+  font-size: 25px;
+  /* list-style: none; */
+}
+.my-nav-container {
+  background: red;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 15px;
+}
+.banner-container {
+  background-image: url(./imageOne.jpg);
+  height: 100vh;
+  width: 100%;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 50px;
+  color: black;
+}
+.container {
+  display: flex;
+  padding: 50px;
+  gap: 100px;
+}
+.myImage {
+  width: 500px;
+  height: auto;
+}
+.form-container {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  margin: 0px auto;
+}
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+}
+.footers {
+  display: flex;
+  flex-direction: column;
+}

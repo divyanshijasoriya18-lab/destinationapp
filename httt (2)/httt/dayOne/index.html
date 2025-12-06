@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Web</title>
+    <style>
+      /* agr directly tag ko style krna hai toh seedha call krlo yaha pe
+           2. agar classs krni hai yaha toh (.) operator use krna hoga
+           3. id use krni hai toh aapko (#) operator use krna hoga */
+      h1 {
+        color: greenyellow;
+      }
+      .mericlass {
+        color: red;
+        font-size: 35px;
+        font-weight: bold;
+        font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+          "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+      }
+      #myid {
+        color: brown;
+      }
+      .customclass {
+        font-size: 50px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- HYPER TEXT MARKUP LANGUAGE -->
+    <!-- WORLD MEI KISI BHI WEBSITE KA BASIC STRUCTURE HTML MEI BANA HOTA HAI -->
+    <!-- HTML IS THE FOUNDTION STONE FOR MERN STACK -->
+    <!-- HTML CAN RUN ONLY IN WEB BROWSER -->
+    <!-- Comments - Crtl + ? -->
+    <!-- HTML IS DIVIDED INTO TWO PARTS  -->
+    <!-- HEAD => it is only visible to the browser, user ko nhi dikhta hai -->
+    <!-- BODY=> it is visible to the user and the brower , iska mtlb apki puri website body tag mei hoti hai -->
+    <!-- tag => <>strting and closing angle brackets ko tag bolte hai </> -->
+    <!-- head => 1. SEO 2. WEBSITE KA TITLE CHANGE 3. FAVICON LAGANA 4. 3rd party or external files ke links 5. style tag ko use krke internal css lagana -->
+    <!-- Live Server => ritik dey -->
+    <!-- Body tag mei puri website lie krti hai -->
+    <!-- Heading tag -->
+    <h1>Hello From Groot</h1>
+    <h2>Hello From Groot</h2>
+    <h3>Hello From Groot</h3>
+    <h4>Hello From Groot</h4>
+    <h5>Hello From Groot</h5>
+    <h6>Hello From Groot</h6>
+    <!-- <h71>Hello From Groot</h71>  - this is called undefined behaviour in html-->
+    <!-- Classes and IDS -->
+    <!-- HTML AND CSS WORKS TOGETHER -->
+    <!-- Class is an attribute (jo ki kisi tag ki visheshta btate hai) -->
+    <!-- class is giving any text name to any tag and then defining css ki properties in style tag -->
+    <h1>I Love India</h1>
+    <h1 class="mericlass">I Love India</h1>
+    <h1 id="myid">I Love India</h1>
+    <h1 class="mericlass">I Love India</h1>
+    <h1 class="mericlass">I Love India</h1>
+    <h1 class="mericlass customclass">I Love India</h1>
+    <h1 class="mericlass">I Love India</h1>
+    <!-- DIV CONTAINER  it is a box only, jaise ki saare tags hote hai html mei bus iski height, width aap define kr skte ho-->
+    <!-- Measuring units are - px, vh(view height), vw(view width), rem, em , %  -->
+    <div
+      style="color: red; width: 300px; height: 300px; background-color: black"
+    >
+      Box One
+    </div>
+    <div
+      style="color: red; width: 300px; height: 300px; background-color: black"
+    >
+      Box One
+    </div>
+    <div
+      style="color: red; width: 300px; height: 300px; background-color: black"
+      ;
+    >
+      Box One
+    </div>
+    <div
+      style="
+        color: red;
+        width: 300px;
+        height: 300px;
+        background-color: black;
+        text-align: center;
+      "
+    >
+      Box One
+    </div>
+  </body>
+</html>
